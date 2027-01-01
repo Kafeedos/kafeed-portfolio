@@ -6,6 +6,9 @@ dist/
 dist-ssr/
 *.local
 
+# vercel cli link
+.vercel/
+
 # inspection only — never shipped
 references/
 
@@ -22,3 +25,5 @@ Thumbs.db
 .idea/
 .vscode/*
 !.vscode/extensions.json
+
+.vercel
