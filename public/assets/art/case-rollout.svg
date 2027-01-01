@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#061e3c" stop-opacity="1"/><stop offset="0.48" stop-color="#1c2a8c" stop-opacity="1"/><stop offset="1" stop-color="#5a1f9a" stop-opacity="1"/></linearGradient>
+<linearGradient id="scr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0926" stop-opacity="1"/><stop offset="1" stop-color="#17113e" stop-opacity="1"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#3fd9ff" stop-opacity="0.4"/><stop offset="1" stop-color="#3fd9ff" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="11" height="11" patternUnits="userSpaceOnUse"><circle cx="2.75" cy="2.75" r="1.4" fill="#3fd9ff" opacity="0.2"/></pattern>
+<radialGradient id="vig" cx=".5" cy=".46" r=".75"><stop offset="0.55" stop-color="#05030f" stop-opacity="0"/><stop offset="1" stop-color="#05030f" stop-opacity="0.6"/></radialGradient>
+</defs>
+<rect width="800" height="600" fill="url(#bg)"/>
+<circle cx="400" cy="230" r="310" fill="url(#glow)"/>
+<g opacity=".25" stroke="#3fd9ff" stroke-width="1.5">
+<line x1="400" y1="250" x2="-250" y2="600"/><line x1="400" y1="250" x2="-120" y2="600"/><line x1="400" y1="250" x2="10" y2="600"/><line x1="400" y1="250" x2="140" y2="600"/><line x1="400" y1="250" x2="270" y2="600"/><line x1="400" y1="250" x2="400" y2="600"/><line x1="400" y1="250" x2="530" y2="600"/><line x1="400" y1="250" x2="660" y2="600"/><line x1="400" y1="250" x2="790" y2="600"/><line x1="400" y1="250" x2="920" y2="600"/><line x1="400" y1="250" x2="1050" y2="600"/>
+<line x1="0" y1="330" x2="800" y2="330"/><line x1="0" y1="380" x2="800" y2="380"/><line x1="0" y1="440" x2="800" y2="440"/><line x1="0" y1="510" x2="800" y2="510"/><line x1="0" y1="590" x2="800" y2="590"/>
+</g>
+<rect width="800" height="600" fill="url(#dots)" opacity=".35"/>
+<!-- central hub monitor -->
+<g transform="translate(260 62)">
+<rect width="280" height="188" rx="18" fill="#0a0820" stroke="#3fd9ff" stroke-width="5"/>
+<rect x="14" y="14" width="252" height="142" rx="9" fill="url(#scr)"/>
+<rect x="32" y="32" width="104" height="11" rx="5.5" fill="#fff4e8" opacity=".85"/>
+<rect x="32" y="51" width="62" height="7" rx="3.5" fill="#ff6fbe" opacity=".85"/>
+<g fill="none" stroke="#3fd9ff" stroke-width="4" stroke-dasharray="6 6" opacity=".85">
+<path d="M72 108 C100 108 100 72 132 72"/>
+<path d="M72 108 C100 108 100 130 132 130"/>
+</g>
+<circle cx="72" cy="108" r="22" fill="#ffd166"/>
+<circle cx="152" cy="72" r="18" fill="#3fd9ff"/><path transform="translate(152 72) scale(0.42)" d="M-18 0 L-5 14 L20 -14" fill="none" stroke="#070716" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="152" cy="130" r="18" fill="#ff6fbe"/><path transform="translate(152 130) scale(0.42)" d="M-18 0 L-5 14 L20 -14" fill="none" stroke="#fff4e8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="190" y="62" width="58" height="9" rx="4.5" fill="#fff4e8" opacity=".6"/>
+<rect x="190" y="82" width="42" height="8" rx="4" fill="#fff4e8" opacity=".3"/>
+<rect x="190" y="112" width="58" height="10" rx="5" fill="#3fd9ff" opacity=".8"/>
+<circle cx="232" cy="36" r="6" fill="#ff6fbe"/><circle cx="214" cy="36" r="6" fill="#ffd166"/>
+<rect x="112" y="188" width="56" height="30" fill="#0a0820"/>
+<rect x="74" y="218" width="132" height="12" rx="6" fill="#0a0820"/>
+</g>
+<g transform="translate(586 92)">
+<circle r="46" fill="#ffd166"/>
+<circle r="56" fill="none" stroke="#ffd166" stroke-width="3" stroke-dasharray="5 8" opacity=".55"/>
+<path transform="translate(0 0) scale(1.05)" d="M-18 0 L-5 14 L20 -14" fill="none" stroke="#070716" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(118 108)">
+<rect x="-58" y="-44" width="116" height="88" rx="22" fill="#ff6fbe"/>
+<rect x="-34" y="-16" width="68" height="9" rx="4.5" fill="#070716" opacity=".8"/>
+<rect x="-34" y="4" width="42" height="8" rx="4" fill="#070716" opacity=".4"/>
+<path d="M-34 44 L-24 28 L-44 28 Z" fill="#ff6fbe"/>
+</g>
+<!-- connectors to stations -->
+<g fill="none" stroke="#fff4e8" stroke-width="3.5" stroke-dasharray="7 9" opacity=".55">
+<path d="M320 292 C250 320 170 330 152 372"/>
+<path d="M400 310 L400 392"/>
+<path d="M480 292 C550 320 630 330 648 372"/>
+</g>
+<!-- workstation cards -->
+<g transform="translate(58 372)">
+<rect width="190" height="180" rx="20" fill="#130d3d" stroke="#3fd9ff" stroke-width="3.5"/>
+<rect x="18" y="18" width="154" height="86" rx="10" fill="url(#scr)" stroke="#3fd9ff" stroke-width="2.5"/>
+<rect x="38" y="36" width="62" height="8" rx="4" fill="#fff4e8" opacity=".7"/>
+<rect x="38" y="52" width="92" height="6" rx="3" fill="#fff4e8" opacity=".3"/>
+<rect x="38" y="74" width="48" height="8" rx="4" fill="#3fd9ff"/>
+<circle cx="144" cy="34" r="13" fill="#3fd9ff"/><path transform="translate(144 34) scale(0.32)" d="M-18 0 L-5 14 L20 -14" fill="none" stroke="#070716" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="80" y="104" width="30" height="14" fill="#130d3d"/>
+<rect x="62" y="118" width="66" height="8" rx="4" fill="#2a1b6a"/>
+<rect x="18" y="140" width="154" height="8" rx="4" fill="#fff4e8" opacity=".15"/>
+<rect x="18" y="140" width="112" height="8" rx="4" fill="#3fd9ff" opacity=".9"/>
+<circle cx="26" cy="164" r="5" fill="#3fd9ff"/><rect x="38" y="160" width="64" height="7" rx="3.5" fill="#fff4e8" opacity=".35"/>
+</g><g transform="translate(305 392)">
+<rect width="190" height="166" rx="20" fill="#130d3d" stroke="#ff6fbe" stroke-width="3.5"/>
+<rect x="18" y="18" width="154" height="86" rx="10" fill="url(#scr)" stroke="#ff6fbe" stroke-width="2.5"/>
+<rect x="38" y="36" width="62" height="8" rx="4" fill="#fff4e8" opacity=".7"/>
+<rect x="38" y="52" width="92" height="6" rx="3" fill="#fff4e8" opacity=".3"/>
+<rect x="38" y="74" width="48" height="8" rx="4" fill="#ff6fbe"/>
+<circle cx="144" cy="34" r="13" fill="#ff6fbe"/><path transform="translate(144 34) scale(0.32)" d="M-18 0 L-5 14 L20 -14" fill="none" stroke="#070716" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="80" y="104" width="30" height="14" fill="#130d3d"/>
+<rect x="62" y="118" width="66" height="8" rx="4" fill="#2a1b6a"/>
+<rect x="18" y="140" width="154" height="8" rx="4" fill="#fff4e8" opacity=".15"/>
+<rect x="18" y="140" width="88" height="8" rx="4" fill="#ff6fbe" opacity=".9"/>
+</g><g transform="translate(552 372)">
+<rect width="190" height="180" rx="20" fill="#130d3d" stroke="#ffd166" stroke-width="3.5"/>
+<rect x="18" y="18" width="154" height="86" rx="10" fill="url(#scr)" stroke="#ffd166" stroke-width="2.5"/>
+<rect x="38" y="36" width="62" height="8" rx="4" fill="#fff4e8" opacity=".7"/>
+<rect x="38" y="52" width="92" height="6" rx="3" fill="#fff4e8" opacity=".3"/>
+<rect x="38" y="74" width="48" height="8" rx="4" fill="#ffd166"/>
+<circle cx="144" cy="34" r="13" fill="#ffd166"/><path transform="translate(144 34) scale(0.32)" d="M-18 0 L-5 14 L20 -14" fill="none" stroke="#070716" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="80" y="104" width="30" height="14" fill="#130d3d"/>
+<rect x="62" y="118" width="66" height="8" rx="4" fill="#2a1b6a"/>
+<rect x="18" y="140" width="154" height="8" rx="4" fill="#fff4e8" opacity=".15"/>
+<rect x="18" y="140" width="132" height="8" rx="4" fill="#ffd166" opacity=".9"/>
+<circle cx="26" cy="164" r="5" fill="#ffd166"/><rect x="38" y="160" width="64" height="7" rx="3.5" fill="#fff4e8" opacity=".35"/>
+</g>
+<path transform="translate(58 78) scale(0.75)" d="M0 -12 C1.5 -4 4 -1.5 12 0 C4 1.5 1.5 4 0 12 C-1.5 4 -4 1.5 -12 0 C-4 -1.5 -1.5 -4 0 -12 Z" fill="#fff4e8" opacity="0.85"/><path transform="translate(742 496) scale(0.65)" d="M0 -12 C1.5 -4 4 -1.5 12 0 C4 1.5 1.5 4 0 12 C-1.5 4 -4 1.5 -12 0 C-4 -1.5 -1.5 -4 0 -12 Z" fill="#ffd166" opacity="0.85"/><path transform="translate(760 288) scale(0.55)" d="M0 -12 C1.5 -4 4 -1.5 12 0 C4 1.5 1.5 4 0 12 C-1.5 4 -4 1.5 -12 0 C-4 -1.5 -1.5 -4 0 -12 Z" fill="#ff6fbe" opacity="0.8"/>
+<rect width="800" height="600" fill="url(#vig)"/>
+</svg>

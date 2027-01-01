@@ -1,0 +1,35 @@
+{
+  "name": "kafeed-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "The First Line - portfolio of Abdulkafid Ibrahim Okeji, customer support and call handling specialist.",
+  "scripts": {
+    "dev": "vite --port 5173 --strictPort",
+    "build": "vite build",
+    "preview": "vite preview --port 4173 --strictPort",
+    "art": "node scripts/generate-art.mjs",
+    "og": "node scripts/generate-og.mjs",
+    "measure": "node \"C:/Users/Fidz/.agents/skills/site-clone/scripts/measure.mjs\" measure/measure.config.json",
+    "diff": "node \"C:/Users/Fidz/.agents/skills/site-clone/scripts/shot-diff.mjs\" measure/shot.config.json"
+  },
+  "dependencies": {
+    "@fontsource/anton": "^6.0.2",
+    "@fontsource/dm-sans": "^6.0.2",
+    "@fontsource/instrument-serif": "^6.0.1",
+    "@fontsource/titan-one": "^6.0.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "gsap": "^3.15.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "latest",
+    "playwright-core": "latest",
+    "pngjs": "latest",
+    "pixelmatch": "latest",
+    "sharp": "latest",
+    "vite": "^8.4.6"
+  }
+}

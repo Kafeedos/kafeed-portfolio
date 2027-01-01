@@ -1,0 +1,164 @@
+/* ==========================================================================
+   Field Notes
+   ========================================================================== */
+
+.notes {
+  position: relative;
+  padding: var(--section-y) 0;
+  background: #070515;
+}
+
+.notes__head {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(260px, 0.8fr);
+  align-items: end;
+  gap: clamp(20px, 3vw, 56px);
+}
+
+.notes__head .section-title {
+  margin-top: 14px;
+}
+
+.notes__head-side .section-sub {
+  margin: 0;
+}
+
+.notes__disclosure {
+  display: inline-block;
+  margin-top: 12px;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted-2);
+}
+
+.notes__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(18px, 2vw, 28px);
+  margin-top: clamp(34px, 4.4vw, 58px);
+}
+
+.note-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid rgba(247, 242, 236, 0.1);
+  border-radius: 24px;
+  background: linear-gradient(180deg, #161335 0%, #0f0d24 100%);
+  transition: transform 0.45s var(--ease-out), border-color 0.45s, box-shadow 0.45s;
+}
+
+.note-card:hover,
+.note-card:focus-within {
+  transform: translateY(-6px);
+  border-color: rgba(255, 142, 199, 0.45);
+  box-shadow: 0 26px 60px rgba(4, 3, 12, 0.55);
+}
+
+.note-card__cover {
+  aspect-ratio: 8 / 5;
+  overflow: hidden;
+  background: #170f3e;
+}
+
+.note-card__cover img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s var(--ease-out);
+}
+
+.note-card:hover .note-card__cover img {
+  transform: scale(1.04);
+}
+
+.note-card__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: clamp(20px, 2.1vw, 28px);
+}
+
+.note-card__meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted-2);
+}
+
+.note-card__tag {
+  color: var(--pink);
+}
+
+.note-card__title {
+  margin: 14px 0 0;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(28px, 2.7vw, 38px);
+  line-height: 1.06;
+  color: var(--cream);
+}
+
+.note-card__excerpt {
+  flex: 1;
+  margin: 14px 0 0;
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: #c3bdd7;
+}
+
+.note-card__foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 24px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(247, 242, 236, 0.1);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--cream);
+}
+
+.note-card__arrow {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid rgba(247, 242, 236, 0.2);
+  transition: background-color 0.3s, border-color 0.3s, color 0.3s, transform 0.3s var(--ease-out);
+}
+
+.note-card:hover .note-card__arrow,
+.note-card:focus-within .note-card__arrow {
+  background: var(--pink);
+  border-color: var(--pink);
+  color: var(--night);
+  transform: translate(3px, -3px);
+}
+
+/* Stretched hit area over the whole card; the button carries the accessible name. */
+.note-card__hit {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  border-radius: inherit;
+}
+
+.note-card__hit:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: -2px;
+}

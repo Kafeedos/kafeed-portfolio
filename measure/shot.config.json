@@ -1,0 +1,14 @@
+{
+  "live": "http://127.0.0.1:4173/",
+  "local": "http://127.0.0.1:5173/",
+  "channel": "chrome",
+  "breakpoints": [375, 768, 1440, 1920],
+  "height": 900,
+  "waitMs": 4200,
+  "fullPage": true,
+  "outDir": "measure/diff",
+  "threshold": 0.1,
+  "maxMismatch": 0.2,
+  "livePrepare": "(async () => { document.documentElement.style.scrollBehavior = 'auto'; const h = document.documentElement.scrollHeight; const step = window.innerHeight * 0.7; for (let y = 0; y <= h; y += step) { window.scrollTo(0, y); await new Promise(r => setTimeout(r, 80)); } await new Promise(r => setTimeout(r, 1500)); window.scrollTo(0, 0); await new Promise(r => setTimeout(r, 600)); return window.scrollY; })()",
+  "localPrepare": "(async () => { document.documentElement.style.scrollBehavior = 'auto'; const h = document.documentElement.scrollHeight; const step = window.innerHeight * 0.7; for (let y = 0; y <= h; y += step) { window.scrollTo(0, y); await new Promise(r => setTimeout(r, 80)); } await new Promise(r => setTimeout(r, 1500)); window.scrollTo(0, 0); await new Promise(r => setTimeout(r, 600)); return window.scrollY; })()"
+}
